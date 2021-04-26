@@ -1,0 +1,1 @@
+This is a simple solar system sandbox where the user can move around our solar system and visit the 8 major planets. The user can set their velocity and simulate real travel times between solar bodies. 
