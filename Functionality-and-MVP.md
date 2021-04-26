@@ -6,7 +6,7 @@
 ## 3. User moveable camera (4/28 - 4/29)
 - User should be able to move the camera around and get 3D angles of objects in the solar system
 
-## 4. User sprite movement (4/29 - 5/1)
+## 4. 2D user sprite movement (4/29 - 5/1)
 - User should be able to move their sprite around with WASD controls
 - User should be able to click around the system and have a sprite move to the clicked location. An ETA should be generated based off user set velocity.
 
